@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cluster playground</title>
+<meta name="description" content="Break a virtualization cluster on purpose and see which machines come back.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Cluster playground</h1>
+<p>Three hosts, a handful of virtual machines, and a button that kills hardware. Break it here so you know what happens when it breaks for real.</p>
+</header>
+<section class="panel" aria-label="Setup">
+<div><h2>Start from</h2><div class="row" id="scenarios"><button data-s="roomy">Room to spare</button><button class="quiet" data-s="packed">Packed full</button><button class="quiet" data-s="uneven">Uneven load</button></div></div>
+<label><span>Reserved for failures: <b id="rv"></b></span><input type="range" id="reserve" min="0" max="60"></label>
+</section>
+<section class="hosts" id="hosts" aria-label="Hosts"></section>
+<div class="row"><button id="balance">Balance the load</button><p id="verdict" aria-live="polite"></p></div>
+<p class="key muted" style="margin:20px 0 32px"><span><i style="background:var(--copper)"></i>high priority</span><span><i style="background:var(--jade)"></i>normal</span><span><i style="background:var(--muted)"></i>low</span></p>
+<div class="under">
+<section><h2>Powered off</h2><p class="muted" id="none">Nothing. Every machine is running.</p><div class="down" id="down"></div></section>
+<section><h2>What just happened</h2><ol class="log" id="log" aria-live="polite"></ol></section>
+</div>
+<footer class="muted"><p>A teaching model that only counts memory. The <a href="https://github.com/benjamingalaz/cluster-playground#what-it-leaves-out">README</a> lists what it leaves out.</p></footer>
+</div>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
