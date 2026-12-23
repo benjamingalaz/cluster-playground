@@ -4,7 +4,7 @@ Three hosts, a handful of virtual machines, and a button that kills hardware. Br
 
 ![One host is down and its machines restarted on the other two](docs/screenshot.png)
 
-Open `index.html` in a browser. There is nothing to install or build.
+**[Play it here](https://benjamingalaz.github.io/cluster-playground/)**, or open `index.html` in a browser. There is nothing to install or build.
 
 ## Things to try
 
